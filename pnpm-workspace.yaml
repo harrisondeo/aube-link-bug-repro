@@ -1,0 +1,6 @@
+nodeLinker: isolated
+frozenLockfile: true
+
+packages:
+  - pkg-a
+  - gems/pkg-b-parent/pkg-b
